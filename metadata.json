@@ -1,0 +1,6 @@
+{
+  "name": "Winter $1K Challenge",
+  "description": "In the next 60 seconds, discover a secret system to make your first $1,000 online in just 3 months—or get double your money back. Holiday offer closes January 1.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
